@@ -1,7 +1,8 @@
 // Service worker — cache offline do app (os laudos ficam no localStorage, não aqui)
-const CACHE = 'laudos-v1';
+const CACHE = 'laudos-v2';
 const ASSETS = [
-  './','./index.html','./styles.css','./templates.js','./app.js',
+  './','./index.html','./styles.css','./parser.js','./figura.js','./pdf.js','./app.js',
+  './vendor/jspdf.umd.min.js','./img/mapa.jpg',
   './manifest.webmanifest','./logo.jpg','./icons/icon-192.png','./icons/icon-512.png'
 ];
 self.addEventListener('install', e=>{
